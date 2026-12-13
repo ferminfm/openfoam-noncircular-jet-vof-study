@@ -1,0 +1,52 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM high-density KH-probe rectangular-slot VOF template                |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform (0 0 0);
+
+boundaryField
+{
+    inletNozzle
+    {
+        // Upstream duct inlet. This is a controlled morphology trigger for a
+        // KH-like probe, not turbulence validation or an atomizer model.
+        // Mean liquid/nozzle U is 12 m/s; pseudo-random fluctuations perturb
+        // all components. The downstream outlet remains open, not velocity-forced.
+        type             turbulentInlet;
+        referenceField   uniform (0 0 12);
+        fluctuationScale (0.08 0.08 0.08);
+        alpha            0.1;
+        value            uniform (0 0 12);
+    }
+
+    nozzleWalls
+    {
+        type            noSlip;
+    }
+
+    nozzleFacePlate
+    {
+        type            noSlip;
+    }
+
+    outlet
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    sides
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+}

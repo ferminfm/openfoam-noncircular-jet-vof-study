@@ -1,0 +1,35 @@
+{
+  "date": "2026-06-22",
+  "classification": "SCOPE_LOCKED_DIAGNOSTIC_CASE_STUDY",
+  "safe_core_claim": "OpenFOAM v2406 CPU/MPI rectangular-slot VOF study and topology-audited scaled high-density gas KH deformation proxy.",
+  "primary_atomization_achieved": false,
+  "gas_density_factor": 20,
+  "liquid_velocity_m_per_s": 12,
+  "estimated_gas_side_weber_number": 53.3333,
+  "final_time_s": 0.012,
+  "mesh_cells": 661248,
+  "slot_resolution": "16 x 12",
+  "persistent_detached_alpha05_components": false,
+  "visual_reconstruction_status": "diagnostic_only_no_public_hero",
+  "required_caveats": [
+    "Not validated atomization and not resolved primary breakup.",
+    "Visual reconstruction derived from existing alpha.water data; it adds no CFD resolution or new physics.",
+    "The render-only rescue is a diagnostic/review package, not a public hero animation."
+  ],
+  "forbidden_claims": [
+    "validated atomization",
+    "resolved primary breakup",
+    "resolved spray",
+    "physical droplets or ligaments as achieved results",
+    "DNS/LES-quality atomization",
+    "production CFD",
+    "experimental agreement",
+    "statistically stationary atomized spray",
+    "public-showcase-ready hero animation"
+  ],
+  "next_appropriate_routes": [
+    "Basilisk/liquid-gas AMR",
+    "separate HPC OpenFOAM VOF campaign",
+    "parcel-spray follow-up only after credible detached/extracted source"
+  ]
+}

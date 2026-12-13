@@ -1,0 +1,109 @@
+{
+  "blockers_to_stationarity": [
+    "downstream aspect-ratio histories remain mixed",
+    "outlet slice is not active by final time, so full-domain late coverage is unavailable",
+    "only four late frames are used for the compact trend check",
+    "not all late frames have acceptable quality flags"
+  ],
+  "classification": "NOT_READY_TRANSIENT_ONLY",
+  "interpretation": "The current setup delays outlet contamination and produces meaningful upstream and midstream histories, but it remains transient because the liquid front has not populated the full extended domain and total area is still evolving.",
+  "late_full_ok_coverage": false,
+  "latest_times": [
+    0.0680000036955,
+    0.070000000298,
+    0.0719999969006,
+    0.0740000009537
+  ],
+  "metrics": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_long_20260617-010444_r4/metrics/rect_slot_slice_metrics.csv",
+  "outlet_active_time": null,
+  "outlet_z": 0.149666666985,
+  "rows": 8550,
+  "run_root": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_long_20260617-010444_r4",
+  "slices_per_time": 225,
+  "station_trends": {
+    "0.005": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 5.967184865348297e-11,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 2.63094725571e-10,
+      "max_abs_centroid_y_last4": 4.07563059413e-12
+    },
+    "0.015": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 8.71713905985205e-10,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.14432781163e-09,
+      "max_abs_centroid_y_last4": 3.73136668903e-10
+    },
+    "0.025": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 3.362866724891345e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 2.03972912616e-08,
+      "max_abs_centroid_y_last4": 8.78246373872e-09
+    },
+    "0.035": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 3.101035094470107e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 5.94993470847e-08,
+      "max_abs_centroid_y_last4": 1.01936323412e-08
+    },
+    "0.05": {
+      "area_trend_last4": "decreasing",
+      "aspect_trend_last4": "oscillatory_or_mixed",
+      "centroid_drift_last4": 1.3537002465694262e-07,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 2.092854614e-07,
+      "max_abs_centroid_y_last4": 5.98988513447e-08
+    },
+    "0.075": {
+      "area_trend_last4": "increasing",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 1.5597753616399774e-06,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.60933271474e-06,
+      "max_abs_centroid_y_last4": 9.43264082006e-08
+    },
+    "0.1": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 2.0854370976871205e-06,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 2.99641548541e-06,
+      "max_abs_centroid_y_last4": 1.65066554805e-07
+    },
+    "0.125": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 1.4780708310956838e-05,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": null,
+      "max_abs_centroid_y_last4": null
+    },
+    "0.145": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": null,
+      "last_quality_flags": "no_liquid_alpha;few_cells_above_threshold",
+      "max_abs_centroid_x_last4": null,
+      "max_abs_centroid_y_last4": null
+    },
+    "0.1496667": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": null,
+      "last_quality_flags": "no_liquid_alpha;few_cells_above_threshold",
+      "max_abs_centroid_x_last4": null,
+      "max_abs_centroid_y_last4": null
+    }
+  },
+  "time_max": 0.0740000009537,
+  "time_min": 0.0,
+  "times": 38,
+  "total_area_trend_last4": "increasing"
+}

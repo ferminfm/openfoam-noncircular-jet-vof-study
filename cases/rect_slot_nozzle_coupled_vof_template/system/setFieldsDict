@@ -1,0 +1,31 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM nozzle-coupled rectangular-slot liquid-air VOF template            |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      setFieldsDict;
+}
+
+defaultFieldValues
+(
+    volScalarFieldValue alpha.water 0
+    volVectorFieldValue U (0 0 0)
+);
+
+regions
+(
+    boxToCell
+    {
+        // Fill the internal nozzle duct with water and initialize a feed
+        // velocity. This is a startup proxy, not an internal-nozzle validation.
+        box (-0.001001 -0.000501 -0.015001) (0.001001 0.000501 0.000001);
+        fieldValues
+        (
+            volScalarFieldValue alpha.water 1
+            volVectorFieldValue U (0 0 8)
+        );
+    }
+);

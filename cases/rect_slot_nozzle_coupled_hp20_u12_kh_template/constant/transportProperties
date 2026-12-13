@@ -1,0 +1,32 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM high-density KH-probe rectangular-slot VOF template                |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      transportProperties;
+}
+
+phases          (water air);
+
+water
+{
+    transportModel  Newtonian;
+    nu              1e-06;
+    rho             1000;
+}
+
+air
+{
+    transportModel  Newtonian;
+    // 20-atm-equivalent density proxy. Dynamic viscosity is kept close to the
+    // baseline air value: mu = rho*nu = 20*7.4e-7 ~= 1.48e-5 Pa s.
+    // This is a scaled high-density gas probe, not 1-atm water-air validation.
+    nu              7.4e-07;
+    rho             20;
+}
+
+// Surface tension is enabled for the water-air VOF interface.
+sigma           0.072;

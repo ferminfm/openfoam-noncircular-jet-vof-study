@@ -1,0 +1,46 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM long rectangular-slot liquid-air VOF template                      |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      alpha.water;
+}
+
+dimensions      [0 0 0 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    inletSlot
+    {
+        // Rectangular liquid inlet: alpha.water=1 injects water phase.
+        type            fixedValue;
+        value           uniform 1;
+    }
+
+    inletAmbient
+    {
+        // Surrounding inlet plane remains air if backflow occurs.
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    sides
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+}

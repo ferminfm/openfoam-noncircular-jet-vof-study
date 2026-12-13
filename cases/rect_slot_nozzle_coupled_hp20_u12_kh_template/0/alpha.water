@@ -1,0 +1,49 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM high-density KH-probe rectangular-slot VOF template                |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      alpha.water;
+}
+
+dimensions      [0 0 0 0 0 0 0];
+
+// External domain starts as air. setFields fills only the internal duct with
+// water before the smoke run.
+internalField   uniform 0;
+
+boundaryField
+{
+    inletNozzle
+    {
+        type            fixedValue;
+        value           uniform 1;
+    }
+
+    nozzleWalls
+    {
+        type            zeroGradient;
+    }
+
+    nozzleFacePlate
+    {
+        type            zeroGradient;
+    }
+
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+
+    sides
+    {
+        type            inletOutlet;
+        inletValue      uniform 0;
+        value           uniform 0;
+    }
+}

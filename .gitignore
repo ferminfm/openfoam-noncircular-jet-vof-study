@@ -1,0 +1,77 @@
+# OpenFOAM generated case products
+processor*/
+postProcessing/
+polyMesh/
+dynamicCode/
+VTK/
+*.vtk
+*.vtp
+*.vtu
+*.vtm
+*.vti
+*.vts
+*.pvtu
+*.pvtp
+*.pvd
+*.foam
+*.OpenFOAM
+*.foam.gz
+*.vtk.gz
+*.vtp.gz
+*.vtu.gz
+
+# Solver logs and runtime output
+log
+log.*
+*.log
+*.out
+*.err
+
+# OpenFOAM time directories. Keep initial-condition 0/ directories tracked.
+**/[1-9]/
+**/[1-9][0-9]*/
+**/[0-9]*.[0-9]*/
+**/[0-9]*[eE][+-][0-9]*/
+**/[0-9]*[eE][0-9]*/
+
+# Reconstructed surfaces and render products
+*.stl
+*.stl.gz
+*.obj
+*.ply
+*.blend
+*.blend[0-9]*
+*.glb
+*.gltf
+frames/
+render_frames/
+*.png
+*.jpg
+*.jpeg
+*.exr
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Keep the curated figures available when importing a clean source tree.
+!docs/assets/openfoam-kh-proxy/openfoam_kh_proxy_*.png
+
+# Local workspaces, raw data and validation output
+stack-validation/
+validation-output/
+raw-data/
+raw_data/
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+# Local configuration and Python state
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/

@@ -1,0 +1,47 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM x010 highres rectangular-slot liquid-air VOF template              |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform (0 0 0);
+
+boundaryField
+{
+    inletSlot
+    {
+        // Axial coordinate is z. Mean inlet speed is 8 m/s.
+        // Built-in turbulentInlet adds deterministic pseudo-random noise.
+        // This is only a morphology trigger, not turbulence validation.
+        type             turbulentInlet;
+        referenceField   uniform (0 0 8);
+        fluctuationScale (0.02 0.02 0.02);
+        alpha            0.1;
+        value            uniform (0 0 8);
+    }
+
+    inletAmbient
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    outlet
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+
+    sides
+    {
+        type            pressureInletOutletVelocity;
+        value           uniform (0 0 0);
+    }
+}

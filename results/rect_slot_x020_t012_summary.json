@@ -1,0 +1,125 @@
+{
+  "blockers_to_stationarity": [
+    "downstream aspect-ratio histories remain mixed",
+    "outlet slice becomes active before final frames",
+    "only four late frames are used for the compact trend check",
+    "not all late frames have acceptable quality flags"
+  ],
+  "classification": "NOT_READY_TRANSIENT_ONLY",
+  "interpretation": "The current setup produces meaningful alpha-water geometry histories, but it should remain classified as transient because the liquid reaches the outlet and downstream geometry is likely boundary-influenced.",
+  "late_full_ok_coverage": false,
+  "latest_times": [
+    0.11400000006,
+    0.115999996662,
+    0.118000000715,
+    0.119999997318
+  ],
+  "metrics": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_x020_t012_20260617-031036_r12/metrics/rect_slot_slice_metrics.csv",
+  "outlet_active_time": 0.112000003457,
+  "outlet_z": 0.199666671455,
+  "rows": 18300,
+  "run_root": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_x020_t012_20260617-031036_r12",
+  "slices_per_time": 300,
+  "station_trends": {
+    "0.005": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.2505265652766927e-10,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.23335128704e-10,
+      "max_abs_centroid_y_last4": 1.35646701912e-14
+    },
+    "0.015": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.483382091124862e-09,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.46791741254e-09,
+      "max_abs_centroid_y_last4": 1.64823094445e-10
+    },
+    "0.025": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 9.77992478630578e-09,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 7.85238940117e-09,
+      "max_abs_centroid_y_last4": 4.76661301468e-10
+    },
+    "0.035": {
+      "area_trend_last4": "decreasing",
+      "aspect_trend_last4": "oscillatory_or_mixed",
+      "centroid_drift_last4": 9.330486526285738e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.13055456744e-07,
+      "max_abs_centroid_y_last4": 2.58858187462e-09
+    },
+    "0.05": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.66334063029688e-07,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.65969955358e-07,
+      "max_abs_centroid_y_last4": 9.68143795718e-08
+    },
+    "0.075": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 2.0124489468305902e-06,
+      "last_quality_flags": "few_cells_above_threshold",
+      "max_abs_centroid_x_last4": 1.51008390499e-06,
+      "max_abs_centroid_y_last4": 2.21824697036e-07
+    },
+    "0.1": {
+      "area_trend_last4": "increasing",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 1.903447292346573e-05,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 3.15157826765e-05,
+      "max_abs_centroid_y_last4": 1.85350424303e-06
+    },
+    "0.125": {
+      "area_trend_last4": "decreasing",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 5.427216442171058e-06,
+      "last_quality_flags": "few_cells_above_threshold",
+      "max_abs_centroid_x_last4": 1.24722265405e-05,
+      "max_abs_centroid_y_last4": 4.4170685298e-06
+    },
+    "0.15": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 6.2923646406453795e-06,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 6.6912790994e-05,
+      "max_abs_centroid_y_last4": 2.74744079841e-06
+    },
+    "0.175": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 2.7596832976380517e-05,
+      "last_quality_flags": "few_cells_above_threshold",
+      "max_abs_centroid_x_last4": 5.56354890547e-05,
+      "max_abs_centroid_y_last4": 1.9056185097e-05
+    },
+    "0.195": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 0.0010364137427599082,
+      "last_quality_flags": "few_cells_above_threshold",
+      "max_abs_centroid_x_last4": 0.000350750622248,
+      "max_abs_centroid_y_last4": 0.0010354158364
+    },
+    "0.1996667": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "insufficient",
+      "centroid_drift_last4": 0.0001618050938652994,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 0.000227372234884,
+      "max_abs_centroid_y_last4": 0.000799198486368
+    }
+  },
+  "time_max": 0.119999997318,
+  "time_min": 0.0,
+  "times": 61,
+  "total_area_trend_last4": "flat_or_small_change"
+}

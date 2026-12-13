@@ -1,0 +1,29 @@
+{
+  "status": "blocked",
+  "source_vof_case": "stack-validation/20260617-openfoam-kh-primary-breakup-probe/kh_nozzle_u8_perturbed_20260617-232728_r4/case",
+  "source_classification": "KH_PROBE_DEFORMED_BUT_NOT_BREAKUP",
+  "workspace": "stack-validation/20260618-openfoam-rect-slot-vof-to-lagrangian-proxy/rect_slot_extraction_work",
+  "collector_z_m": 0.02,
+  "collector_face_count": 7296,
+  "extraction_performed": true,
+  "postprocess_command": "interFoam -postProcess -time '0:0.004' -fields '(alpha.water U phi)'",
+  "alpha_thresholds_attempted": [
+    0.1,
+    0.5
+  ],
+  "eulerian_particle_cloud_found": false,
+  "empty_cloud_field_files_written": true,
+  "eulerian_particle_count": 0,
+  "particles_in_progress_late": 1,
+  "sprayfoam_followup_performed": false,
+  "spray_cloud_found": false,
+  "spray_parcel_count": 0,
+  "parcel_fields_found": [],
+  "metrics_written": false,
+  "classification": "RECT_SLOT_EXTRACTION_BLOCKED",
+  "rect_slot_proxy_feasible": false,
+  "physical_validation": false,
+  "primary_atomization_resolved": false,
+  "primary_atomization_route": "Basilisk_or_HPC_not_local_OpenFOAM_interFoam",
+  "caveat": "The best rectangular-slot VOF source remained a connected deformed jet at the collector; extractEulerianParticles produced zero collected particles, so no sprayFoam follow-up or parcel metrics were run."
+}

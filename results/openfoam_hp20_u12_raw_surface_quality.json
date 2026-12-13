@@ -1,0 +1,53 @@
+{
+  "source_id": "hp20_u12_alpha05_final_surface",
+  "input_vtp": "stack-validation/20260618-openfoam-high-pressure-kh-vof-probe/hp20_u12_smoke_20260618-042328_r4/case/postProcessing/alphaSurfaces/0.012/alpha05.vtp",
+  "dedupe_tol": 1e-11,
+  "point_count": 42794,
+  "face_count": 85252,
+  "duplicate_vertices": 0,
+  "degenerate_faces": 0,
+  "boundary_edges": 254,
+  "nonmanifold_edges": 10,
+  "component_count": 26,
+  "largest_component_faces": 83472,
+  "largest_component_fraction": 0.9791207244404824,
+  "bbox_min": [
+    -0.0016098085325211287,
+    -0.002052764408290386,
+    -0.00025977115728892386
+  ],
+  "bbox_max": [
+    0.0016550642903894186,
+    0.0013736824039369822,
+    0.05999999865889549
+  ],
+  "bbox_extents": [
+    0.0032648728229105473,
+    0.0034264468122273684,
+    0.060259769816184416
+  ],
+  "centroid": [
+    2.6637853130034966e-05,
+    5.869331048705898e-06,
+    0.034492623284262454
+  ],
+  "surface_area": 0.0003692325623212985,
+  "enclosed_volume_if_closed": null,
+  "is_closed_manifold_like": false,
+  "face_area_min": 4.845796371986831e-15,
+  "face_area_p05": 7.951560665927288e-11,
+  "face_area_median": 3.27648999012854e-09,
+  "face_area_p95": 1.2620126301873444e-08,
+  "face_area_max": 4.024250564774093e-08,
+  "triangle_aspect_ratio_median": 3.2346306283028516,
+  "triangle_aspect_ratio_p95": 16.27604547559253,
+  "triangle_aspect_ratio_max": 8182.2777750408395,
+  "paired_edge_orientation_fraction": 1.0,
+  "wireframe_likelihood_drivers": {
+    "open_surface_boundary_edges": true,
+    "nonmanifold_edges": true,
+    "degenerate_faces": false,
+    "duplicate_vertices": false,
+    "thin_surface": true
+  }
+}

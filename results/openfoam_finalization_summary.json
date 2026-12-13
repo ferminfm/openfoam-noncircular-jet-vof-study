@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "vof_final_classification": "OPENFOAM_VOF_GEOMETRY_PROXY_READY; OPENFOAM_VOF_PRIMARY_ATOMIZATION_NOT_ACHIEVED",
+  "primary_atomization_achieved": false,
+  "geometry_proxy_ready": true,
+  "sprayfoam_available": true,
+  "dpmfoam_available": true,
+  "reacting_parcel_available": true,
+  "vof_to_lagrangian_tutorial_available": true,
+  "primary_atomization_route": "BASILISK_PRIMARY_ATOMIZATION_NEXT",
+  "secondary_openfoam_branch": "SPRAYFOAM_AUDIT_NEXT",
+  "sprayfoam_next_task_recommended": true,
+  "vof_to_dpm_source_search_recommended": true,
+  "basilisk_primary_atomization_recommended": true,
+  "hpc_openfoam_path_recommended": true,
+  "no_solver_runs_performed": true
+}

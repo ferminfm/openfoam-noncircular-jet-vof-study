@@ -1,0 +1,45 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM high-density KH-probe rectangular-slot VOF template                |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+
+application     interFoam;
+
+startFrom       startTime;
+startTime       0;
+
+stopAt          endTime;
+// Staged high-density KH probe defaults:
+// - smoke: run to 0.002 s;
+// - continuation may increase endTime to 0.012 s after stability is checked.
+endTime         0.002;
+
+deltaT          2.083e-06;
+
+writeControl    adjustableRunTime;
+writeInterval   0.0005;
+purgeWrite      0;
+
+writeFormat     ascii;
+writePrecision  6;
+writeCompression off;
+
+timeFormat      general;
+timePrecision   6;
+
+runTimeModifiable yes;
+
+adjustTimeStep  yes;
+maxCo           0.3;
+maxAlphaCo      0.3;
+maxDeltaT       2.083e-06;
+
+functions
+{
+}

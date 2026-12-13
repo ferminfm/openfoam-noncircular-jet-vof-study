@@ -1,0 +1,47 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM nozzle-coupled rectangular-slot liquid-air VOF template            |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      p_rgh;
+}
+
+dimensions      [1 -1 -2 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    inletNozzle
+    {
+        type            fixedFluxPressure;
+        value           uniform 0;
+    }
+
+    nozzleWalls
+    {
+        type            fixedFluxPressure;
+        value           uniform 0;
+    }
+
+    nozzleFacePlate
+    {
+        type            fixedFluxPressure;
+        value           uniform 0;
+    }
+
+    outlet
+    {
+        type            totalPressure;
+        p0              uniform 0;
+    }
+
+    sides
+    {
+        type            totalPressure;
+        p0              uniform 0;
+    }
+}

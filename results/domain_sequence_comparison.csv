@@ -1,0 +1,5 @@
+case_id,axial_length_m,axial_cells,cell_count,end_time_s,latest_metric_time_s,ranks_4_wall_s,ranks_12_wall_s,metric_rows,time_count,slice_count,z_max_alpha_positive_latest_m,outlet_z_m,outlet_active_time_s,detector_or_assessment_classification,interpretation
+rect_slot_003,0.04,60,27360,0.03,0.0299999993294,29.69,18.70,960,16,60,0.039666665718,0.039666665718,0.0240000002086,POSSIBLE_LATE_TRANSIENT_WINDOW,outlet contaminated before final frames
+rect_slot_extended_005,0.10,150,68400,0.05,0.0500000007451,114.67,73.11,3900,26,150,0.0903333351016,0.0996666662395,,NOT_READY_TRANSIENT_ONLY,outlet delayed but domain still filling
+rect_slot_long_0075,0.15,225,102600,0.075,0.0740000009537,274.81,181.22,8550,38,225,0.133000001311,0.149666666985,,POSSIBLE_LOCAL_QUASI_STEADY_WINDOW,local stable window found but global area/front still transient
+rect_slot_x020_009,0.20,300,136800,0.09,0.0900000035763,663.63,555.69,13800,46,300,0.162333332002,0.199666671455,,NOT_READY_TRANSIENT_ONLY,no outlet activation but detector stable span below threshold and global metrics transient

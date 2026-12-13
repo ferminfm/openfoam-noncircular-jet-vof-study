@@ -1,0 +1,52 @@
+{
+  "generated_at_utc": "2026-06-22T14:47:20.835339+00:00",
+  "case_id": "hp20_u12",
+  "case_path": "stack-validation/20260618-openfoam-high-pressure-kh-vof-probe/hp20_u12_smoke_20260618-042328_r4/case",
+  "safe_case_scope": "diagnostic",
+  "nondimensional_parameters": {
+    "estimated_gas_side_weber_number": 53.3333,
+    "final_time_s": 0.012,
+    "gas_density_factor": 20,
+    "liquid_velocity_m_per_s": 12,
+    "mesh_cells": 661248,
+    "slot_resolution": "16 x 12"
+  },
+  "topology_summary": {
+    "largest_component_final_fraction": 0.9791207244404824,
+    "persistent_detached_candidate_found": false,
+    "max_component_count": 26
+  },
+  "fidelity_summary": {
+    "frame_count": 5,
+    "strict_pass_count": 5,
+    "visual_pass_count": 5,
+    "all_five_strict": true,
+    "all_five_visual": true
+  },
+  "regression_summary": {
+    "tests_run": 19,
+    "tests_failed": 0
+  },
+  "reproducibility": {
+    "dry_run_passed": true
+  },
+  "provenance": {
+    "identity_classification": "EVIDENCE_BUNDLE_READY",
+    "required_caveats": [
+      "Not validated atomization and not resolved primary breakup.",
+      "Visual reconstruction derived from existing alpha.water data; it adds no CFD resolution or new physics.",
+      "The render-only rescue is a diagnostic/review package, not a public hero animation."
+    ],
+    "forbidden_claims": [
+      "validated atomization",
+      "resolved primary breakup",
+      "resolved spray",
+      "physical droplets or ligaments as achieved results",
+      "DNS/LES-quality atomization",
+      "production CFD",
+      "experimental agreement",
+      "statistically stationary atomized spray",
+      "public-showcase-ready hero animation"
+    ]
+  }
+}

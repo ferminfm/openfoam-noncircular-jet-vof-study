@@ -1,0 +1,3 @@
+case_id,inlet_velocity_m_per_s,reynolds_number,weber_number,end_time,write_interval,ranks,wall_time_seconds,solver_clock_time_seconds,mesh_cells,slot_cells,max_courant,max_interface_courant,cumulative_continuity_error,alpha_water_min,alpha_water_max,vtk_alpha_frames,metric_data_rows,final_active_z_max_m,final_ok_slice_count,classification
+rect_slot_x020_refined_u4_smoke,4,5333.333333333333,296.2962962962963,0.004,0.002,4,256,236,547200,8x6,0.111903,0.111903,5.85115e-07,-1.82422e-07,1,3,900,0.0189999993891,24,stable_bounded_smoke
+rect_slot_x020_refined_u8_micro,8,10666.666666666666,1185.1851851851852,0.002,0.001,4,265,244,547200,8x6,0.108986,0.0943236,3.86308e-07,-2.46095e-07,1,3,900,0.0189999993891,23,U8_STABLE_BUT_NOT_BREAKUP

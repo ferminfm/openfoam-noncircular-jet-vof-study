@@ -1,0 +1,42 @@
+{
+  "status": "success",
+  "source_tutorial": "stack-validation/20260618-openfoam-vof-to-lagrangian-spray-smoke/tutorial_work/vofToLagrangian",
+  "eulerian_case": "eulerianInjection",
+  "spray_case": "lagrangianParticleInjection",
+  "eulerian_final_time": 0.012,
+  "eulerian_particle_count": 820,
+  "eulerian_fields_found": [
+    "positions",
+    "U",
+    "d",
+    "origId",
+    "origProcId",
+    "soi",
+    "tag"
+  ],
+  "eulerian_particle_diameter_min_m": 0.000427637,
+  "eulerian_particle_diameter_max_m": 0.00359552,
+  "spray_cloud_name": "sprayCloud",
+  "spray_final_time": 0.012,
+  "spray_parcel_count_from_log": 820,
+  "spray_fields_found": [
+    "positions",
+    "U",
+    "d",
+    "mass0",
+    "nParticle",
+    "rho",
+    "sigma",
+    "T",
+    "active",
+    "typeId",
+    "origId",
+    "origProcId"
+  ],
+  "sample_metrics_csv": "results/openfoam_parcel_metric_schema_sample.csv",
+  "classification": "VOF_TO_LAGRANGIAN_SMOKE_PASSED",
+  "rect_slot_adaptation_feasible": true,
+  "primary_atomization_resolved": false,
+  "physical_validation": false,
+  "caveat": "Tutorial smoke only; post-primary Lagrangian spray proxy path, not resolved primary atomization or validation."
+}

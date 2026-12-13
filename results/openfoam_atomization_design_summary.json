@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "solver_run_performed": false,
+  "hydraulic_diameter_m": 0.0013333333,
+  "slot_width_m": 0.002,
+  "slot_height_m": 0.001,
+  "verified_case_air_density_kg_m3": 1.0,
+  "u40_physical_we_g": 29.6296296296,
+  "u60_physical_we_g": 66.6666666667,
+  "u40_physical_we_g_band": "kh_corrugation_candidate",
+  "u60_physical_we_g_band": "breakup_proxy_candidate",
+  "representative_local_physical_case": {
+    "slot_resolution": "32 x 24",
+    "velocity_m_s": 40,
+    "external_length_dh": 20,
+    "estimated_cells": 1183488,
+    "selected_dt_s": 1.042e-07,
+    "rough_clock_3_ext_s": 50955.0174216028,
+    "runtime_class": "not_local"
+  },
+  "representative_scaled_proxy": {
+    "velocity_m_s": 20,
+    "sigma_scale": 0.5,
+    "rho_g_scale": 5,
+    "we_g": 74.0740740741,
+    "we_g_band": "breakup_proxy_candidate",
+    "caveat": "scaled_nonphysical_proxy_not_validation"
+  },
+  "recommended_classification": "BASILISK_PRIMARY_ATOMIZATION_RECOMMENDED",
+  "recommended_case_family": "Family D - Basilisk/liquid-gas primary atomization; Family B only if OpenFOAM HPC is required",
+  "local_physical_case_feasible": false,
+  "local_scaled_proxy_feasible": false,
+  "hpc_openfoam_required_for_physical_openfoam": true,
+  "basilisk_recommended": true,
+  "recommended_next_step": "Do not run another local OpenFOAM VOF atomization case. Use Basilisk/liquid-gas for primary-breakup morphology, or design a separate HPC OpenFOAM U40-U60 48x36+ case if OpenFOAM must be used."
+}

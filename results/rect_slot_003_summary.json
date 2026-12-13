@@ -1,0 +1,68 @@
+{
+  "blockers_to_stationarity": [
+    "downstream aspect-ratio histories remain mixed",
+    "outlet slice becomes active before final frames",
+    "only four late frames are used for the compact trend check"
+  ],
+  "classification": "POSSIBLE_LATE_TRANSIENT_WINDOW",
+  "interpretation": "The current setup produces meaningful alpha-water geometry histories, but it should remain classified as transient because the liquid reaches the outlet and downstream geometry is likely boundary-influenced.",
+  "late_full_ok_coverage": true,
+  "latest_times": [
+    0.0240000002086,
+    0.0260000005364,
+    0.0280000008643,
+    0.0299999993294
+  ],
+  "metrics": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_geometry_data_20260614-050921_r4/metrics/rect_slot_slice_metrics.csv",
+  "outlet_active_time": 0.0240000002086,
+  "outlet_z": 0.039666665718,
+  "rows": 960,
+  "run_root": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_geometry_data_20260614-050921_r4",
+  "slices_per_time": 60,
+  "station_trends": {
+    "0.005": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.6835400832173302e-10,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 2.11327271144e-10,
+      "max_abs_centroid_y_last4": 4.32803788455e-12
+    },
+    "0.015": {
+      "area_trend_last4": "flat_or_small_change",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.4558049289263292e-09,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.12232009112e-09,
+      "max_abs_centroid_y_last4": 5.34218079737e-10
+    },
+    "0.025": {
+      "area_trend_last4": "increasing",
+      "aspect_trend_last4": "flat_or_small_change",
+      "centroid_drift_last4": 1.6028140264048017e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 1.68295054073e-08,
+      "max_abs_centroid_y_last4": 9.83092462134e-09
+    },
+    "0.035": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "oscillatory_or_mixed",
+      "centroid_drift_last4": 4.799662073994994e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 3.22952527331e-08,
+      "max_abs_centroid_y_last4": 1.6155428115e-08
+    },
+    "0.0396667": {
+      "area_trend_last4": "oscillatory_or_mixed",
+      "aspect_trend_last4": "oscillatory_or_mixed",
+      "centroid_drift_last4": 1.9713787459974418e-08,
+      "last_quality_flags": "ok",
+      "max_abs_centroid_x_last4": 5.24082617661e-08,
+      "max_abs_centroid_y_last4": 7.62414003771e-09
+    }
+  },
+  "time_max": 0.0299999993294,
+  "time_min": 0.0,
+  "times": 16,
+  "total_area_trend_last4": "flat_or_small_change"
+}

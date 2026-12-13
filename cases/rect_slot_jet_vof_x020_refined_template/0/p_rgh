@@ -1,0 +1,41 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM x020 refined rectangular-slot liquid-air VOF template              |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volScalarField;
+    object      p_rgh;
+}
+
+dimensions      [1 -1 -2 0 0 0 0];
+
+internalField   uniform 0;
+
+boundaryField
+{
+    inletSlot
+    {
+        type            fixedFluxPressure;
+        value           uniform 0;
+    }
+
+    inletAmbient
+    {
+        type            totalPressure;
+        p0              uniform 0;
+    }
+
+    outlet
+    {
+        type            totalPressure;
+        p0              uniform 0;
+    }
+
+    sides
+    {
+        type            totalPressure;
+        p0              uniform 0;
+    }
+}

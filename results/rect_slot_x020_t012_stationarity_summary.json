@@ -1,0 +1,63 @@
+{
+  "best_window": {
+    "classification": "NOT_READY_TRANSIENT_ONLY",
+    "end_time": 0.119999997318,
+    "frame_count": 12,
+    "front_rel_change": 0.1137123904871296,
+    "max_stable_area_rel_span": 0.07593964036574237,
+    "max_stable_aspect_rel_span": 3.964835972558728e-07,
+    "max_stable_centroid_drift": 9.146199808407802e-09,
+    "max_usable_area_rel_span": 1.3152236114621703,
+    "max_usable_aspect_rel_span": 1.5947759801557657,
+    "max_usable_centroid_drift": 9.033731959169556e-07,
+    "outlet_active": true,
+    "stable_slice_count": 30,
+    "stable_span": 0.01933333370832,
+    "stable_z_max": 0.0250000003725,
+    "stable_z_min": 0.00566666666418,
+    "start_time": 0.097999997437,
+    "total_area_rel_change": 0.0698590921015138,
+    "usable_slice_count": 240,
+    "z_upper_tested": 0.16500000447
+  },
+  "candidate_window_count": 7,
+  "classification": "NOT_READY_TRANSIENT_ONLY",
+  "criteria": {
+    "area_rel_tol": 0.08,
+    "aspect_rel_tol": 0.18,
+    "centroid_drift_tol": 5e-06,
+    "front_buffer": 0.01,
+    "front_rel_tol": 0.03,
+    "inlet_margin": 0.005,
+    "max_window_frames": 12,
+    "min_frames": 6,
+    "min_stable_slices": 20,
+    "min_stable_span": 0.02,
+    "outlet_margin": 0.01,
+    "total_area_rel_tol": 0.05
+  },
+  "interpretation": "Objective detector for geometry metrics only; physical_validation=false. READY_FOR_LOCAL_GEOMETRY_PROXY_EXPORT means local proxy export only; READY_FOR_LONGER_STATIONARITY_RUN means suitable for a longer stationarity run, not fit-ready validation.",
+  "latest_time_summary": {
+    "active_cell_slice_count": 248,
+    "alpha_positive_slice_count": 300,
+    "ok_slice_count": 232,
+    "outlet_active": true,
+    "quality_flag_summary": {
+      "few_cells_above_threshold": 68,
+      "ok": 232
+    },
+    "time": 0.119999997318,
+    "total_area_proxy": 0.0006289749100640879,
+    "total_slices": 300,
+    "z_max_alpha_positive": 0.199666671455,
+    "z_max_ok": 0.199666671455
+  },
+  "metrics": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_x020_t012_20260617-031036_r12/metrics/rect_slot_slice_metrics.csv",
+  "outlet_active_time": 0.109999999404,
+  "outlet_z": 0.199666671455,
+  "run_root": "stack-validation/20260612-openfoam-noncircular-jet-vof/rect_slot_x020_t012_20260617-031036_r12",
+  "slice_count": 300,
+  "time_count": 61,
+  "time_max": 0.119999997318,
+  "time_min": 0.0
+}

@@ -1,0 +1,14 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| OpenFOAM x010 highres rectangular-slot liquid-air VOF template              |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      turbulenceProperties;
+}
+
+// Laminar is selected for the first smoke case. This is a stability and setup
+// choice, not a claim about real atomizing jet turbulence.
+simulationType  laminar;
